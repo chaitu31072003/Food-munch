@@ -1,0 +1,185 @@
+.body{
+ background-image: url("https://images.pexels.com/photos/7340914/pexels-photo-7340914.jpeg"); 
+ background-size: cover; 
+height:100vh;
+margin-top: 100px;
+}  
+
+.A{
+height:50px;
+width:60px;
+border-radius: 10px;
+}
+
+ #Ab{
+margin-top: 200px;
+
+
+} 
+
+ #J{
+background-color: transparent;
+border-color: yellow;
+color: yellow;
+padding: 7px;
+border-radius: 10px;
+}  
+
+.R{
+
+    height:100px;
+    width:100px;
+       
+}
+
+
+.G{
+margin-top: 40px;
+border-radius: 10px;
+}
+ .H{
+
+margin-top: 40px;
+border-radius: 10px;
+
+
+ }
+ .Y{
+    margin-top: 40px;
+   background-color: white;
+ }
+ 
+ #gy{
+  border:soild #d4cecd; 
+  border-radius: 10px; 
+  padding: 10px;
+ }
+ 
+ #balu{
+margin-top:180px;
+
+ }
+
+
+
+.i{
+
+    height:200px;
+    width:200px;
+    border-radius: 10px;
+    margin-top:30px;
+   
+}
+.l{
+
+
+    
+    height:200px;
+    width:200px;
+    border-radius: 10px;
+    margin-top:30px;
+   
+}
+
+.p{
+    margin-right: 50px;
+     height:150px;
+    width:150px;
+    border-radius: 10px;
+    margin-top:30px;
+}
+
+
+
+
+
+#e{
+   border-radius: 20px;
+   border: 4px soild rgb(206, 204, 204); 
+   padding: 10px;
+  
+}
+#r{
+    margin-top:150px;
+}
+
+
+.g{
+height: 200px; ;
+width:200px; ;
+}
+
+
+#v{
+    padding: 10px;
+    border: 2px solid white;
+    background-color: white;
+    
+}
+
+
+
+.atm{
+height:40px;
+width:80px;
+}
+
+
+
+
+.hope{
+height:45px;
+width:45px;
+ 
+border-radius: 10px; 
+margin-left: 13px;
+margin-top: 10px;
+}
+ 
+.men{
+background-color: darksalmon;
+height:70px;
+width:70px;
+border-radius: 50px;
+margin-left: 40px;
+} 
+
+.hat{
+background-color: rgb(15, 88, 152);
+padding-bottom: 100px;
+padding-top: 50px;
+margin-top: 300px;
+}
+
+
+.hub{
+background-color:#d0b200;
+color: #d4cecd;
+height:45px;
+width:140px;
+border-radius: 8px;
+margin-top: 20px;
+margin-left: 30px;
+}
+
+.set{
+color:black;
+font-family:"Roboto";
+font-weight: 700;
+font-size:25px;
+}
+
+
+.tet{
+color:grey;
+font-family: "Roboto";
+font-size: 12px;
+}
+
+
+
+ 
+.bg{
+background-image: radial-gradient(white, orange);
+
+}
